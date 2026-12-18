@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="A Origem do Silêncio — a Call of Cthulhu 7th Edition virtual tabletop">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="58%" r="75%">
+      <stop offset="0" stop-color="#0f1a17"/>
+      <stop offset=".55" stop-color="#070b0a"/>
+      <stop offset="1" stop-color="#020303"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#4fae8a" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#4fae8a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#d8ffe9"/>
+      <stop offset=".35" stop-color="#93f2c8"/>
+      <stop offset="1" stop-color="#1f5a46"/>
+    </radialGradient>
+    <linearGradient id="tent" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0b1412"/>
+      <stop offset="1" stop-color="#16241f"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/>
+      <feColorMatrix values="0 0 0 0 .8  0 0 0 0 .8  0 0 0 0 .75  0 0 0 .07 0"/>
+    </filter>
+    <radialGradient id="vig" cx="50%" cy="50%" r="72%">
+      <stop offset=".6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".85"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+
+  <!-- fog -->
+  <g filter="url(#blur)" opacity=".55">
+    <ellipse cx="260" cy="330" rx="300" ry="60" fill="#2f403a">
+      <animate attributeName="cx" values="240;300;240" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1010" cy="320" rx="320" ry="70" fill="#2f403a">
+      <animate attributeName="cx" values="1040;980;1040" dur="22s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="640" cy="372" rx="520" ry="48" fill="#22302b"/>
+  </g>
+
+  <!-- the eye -->
+  <ellipse cx="640" cy="118" rx="150" ry="90" fill="url(#glow)">
+    <animate attributeName="opacity" values=".7;1;.7" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g transform="translate(640 118)">
+    <path d="M-58 0 Q0 -36 58 0 Q0 36 -58 0Z" fill="#0a1210" stroke="#4fae8a" stroke-width="1.4" opacity=".95"/>
+    <ellipse rx="15" ry="15" fill="url(#iris)">
+      <animate attributeName="ry" values="15;15;15;1;15;15" keyTimes="0;.6;.9;.93;.96;1" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="3" ry="11" fill="#030505">
+      <animate attributeName="ry" values="11;11;11;.5;11;11" keyTimes="0;.6;.9;.93;.96;1" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <g stroke="#4fae8a" stroke-width="1" opacity=".55" fill="none">
+      <path d="M-74 -8 L-96 -20 M-76 0 L-104 0 M-74 8 L-96 20"/>
+      <path d="M74 -8 L96 -20 M76 0 L104 0 M74 8 L96 20"/>
+    </g>
+  </g>
+
+  <!-- tentacles, left -->
+  <g fill="url(#tent)" stroke="#3a4f47" stroke-width="1.4">
+    <path d="M-20 400 C40 330 20 260 80 220 C120 195 150 215 130 240 C112 262 90 250 98 236 C70 262 96 310 60 400Z">
+      <animateTransform attributeName="transform" type="rotate" values="0 40 400;2.5 40 400;0 40 400" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M60 400 C120 350 150 300 210 300 C250 300 262 330 240 344 C222 355 206 342 214 330 C180 330 160 360 150 400Z">
+      <animateTransform attributeName="transform" type="rotate" values="0 110 400;-3 110 400;0 110 400" dur="11s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#3a4f47" opacity=".6">
+    <circle cx="72" cy="300" r="4"/><circle cx="84" cy="268" r="3.5"/><circle cx="100" cy="244" r="3"/>
+    <circle cx="178" cy="320" r="3.5"/><circle cx="206" cy="312" r="3"/>
+  </g>
+
+  <!-- tentacles, right -->
+  <g fill="url(#tent)" stroke="#3a4f47" stroke-width="1.4">
+    <path d="M1300 400 C1240 320 1262 250 1200 214 C1160 192 1128 214 1150 240 C1168 262 1192 250 1184 236 C1212 262 1186 312 1222 400Z">
+      <animateTransform attributeName="transform" type="rotate" values="0 1240 400;-2.5 1240 400;0 1240 400" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1220 400 C1160 352 1130 302 1070 302 C1030 302 1018 332 1040 346 C1058 357 1074 344 1066 332 C1100 332 1120 362 1130 400Z">
+      <animateTransform attributeName="transform" type="rotate" values="0 1170 400;3 1170 400;0 1170 400" dur="12s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#3a4f47" opacity=".6">
+    <circle cx="1208" cy="300" r="4"/><circle cx="1196" cy="268" r="3.5"/><circle cx="1180" cy="244" r="3"/>
+    <circle cx="1102" cy="322" r="3.5"/><circle cx="1074" cy="314" r="3"/>
+  </g>
+
+  <!-- blood dripping from the top -->
+  <g fill="#7d1a15">
+    <path d="M0 0 H1280 V7 C1240 9 1232 7 1200 9 C1180 10 1176 22 1170 9 C1130 6 1100 10 1060 8 C1020 7 1008 30 1000 8 C960 6 900 10 860 8 C820 6 800 9 760 8 C730 7 722 16 716 8 C680 6 600 10 560 8 C520 7 512 40 504 9 C470 7 420 10 380 8 C340 7 330 18 322 8 C280 6 220 10 180 8 C150 7 140 26 132 9 C100 7 60 10 0 8Z"/>
+    <ellipse cx="504" cy="46" rx="3.2" ry="5">
+      <animate attributeName="cy" values="40;120;400" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" dur="6s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1000" cy="36" rx="2.8" ry="4.5">
+      <animate attributeName="cy" values="32;100;400" dur="8.5s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" dur="8.5s" begin="2s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- title -->
+  <g text-anchor="middle" font-family="'IM Fell English SC','IM FELL English SC',Garamond,'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif">
+    <text x="640" y="262" font-size="64" letter-spacing="10" fill="#000" opacity=".8" filter="url(#soft)">A ORIGEM DO SILÊNCIO</text>
+    <text x="640" y="258" font-size="64" letter-spacing="10" fill="#d9d3c1">A ORIGEM DO SILÊNCIO
+      <animate attributeName="opacity" values="1;1;.55;1;1;.8;1" keyTimes="0;.7;.72;.74;.9;.91;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <path d="M430 284 H600 M680 284 H850" stroke="#4fae8a" stroke-width="1" opacity=".6"/>
+    <path d="M640 276 l8 8 -8 8 -8 -8Z" fill="none" stroke="#c8a862" stroke-width="1.2"/>
+    <text x="640" y="322" font-size="17" letter-spacing="4" fill="#93f2c8" opacity=".85">CALL OF CTHULHU 7TH EDITION · MULTIPLAYER VIRTUAL TABLETOP</text>
+    <text x="640" y="352" font-size="15" letter-spacing="3" fill="#8b8676" font-style="italic">the Keeper narrates · the investigators endure</text>
+  </g>
+
+  <rect width="1280" height="400" fill="url(#vig)"/>
+  <rect width="1280" height="400" filter="url(#grain)"/>
+  <rect x=".5" y=".5" width="1279" height="399" fill="none" stroke="#22302b"/>
+</svg>
